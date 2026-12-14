@@ -1,52 +1,195 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    VocabularyService: 
-      $ref: "https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/model.yaml#/VocabularyService"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/swagger.yaml
 info:
-  description:  |
-    A data model for a Vocabulary Service tool. This service manages and hosts data models like vocabularies, ontologies, and schemas. It extends the base ToolInformation model.
   title: VocabularyService
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - VocabularyService
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/examples/example-normalized.jsonld"
+  description: A data model for a Vocabulary Service tool. This service manages and hosts data models like vocabularies, ontologies, and schemas. It extends the base ToolInformation model.
+  version: 0.0.1
+externalDocs:
+  description: VocabularyService data model
+  url: https://github.com/smart-data-models/dataModel.DataSpace/tree/master/VocabularyService
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getVocabularyServiceEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - VocabularyService
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/VocabularyService'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:VocabularyService:VocabServ-001
+                    type: VocabularyService
+                    title: OntoManager Pro
+                    description: A professional service for managing and publishing enterprise ontologies and data schemas.
+                    url: https://example.com/ontomanager
+                    hasVersion: 2.5.0
+                    maintainer:
+                      name: Semantic Solutions Inc.
+                      url: https://semanticsol.com
+                    dataspaceProductPurpose: To provide a centralized, governed repository for data models, ensuring semantic interoperability across the data space.
+                    documentation: https://docs.semanticsol.com/ontomanager
+                    license: https://example.com/licenses/commercial-eula
+                    licenseDeclared: UNLICENSED
+                    dataspaceServiceCategory: Federation services
+                    dataspaceService: Vocabulary Services
+                    dataspaceBuildingBlock: Semantic Interoperability
+                    technologyReadinessLevel: 9
+                    dataModelDomain:
+                    - Healthcare
+                    - Finance
+                    dataModelSpecificationType: Ontology
+                    supportedSyntaxes:
+                    - OWL
+                    - RDFS
+                    - SKOS
+                    - SHACL
+                    importFormats:
+                    - application/rdf+xml
+                    - text/turtle
+                    - application/vnd.ms-excel
+                    exportFormats:
+                    - application/json
+                    - application/rdf+xml
+                    - text/turtle
+                    dataModelVersioning: Full History
+                    governanceFeatures: Role-based access control, working groups workflows, change request management.
+                    publicationAccessibility:
+                    - Persistent URIs
+                    - SPARQL endpoint
+                    - Web Portal
+                    validationCapabilities: SHACL validator
+                    supportedStandards: ISO 15926
+                    mappingFunctionalities: Provides a graphical interface for creating and managing mappings between different ontologies.
+                    '@context': https://smart-data-models.github.io/dataModel.DataSpace/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:VocabularyService:VocabServ-001
+                    type: VocabularyService
+                    title:
+                      type: Property
+                      value: OntoManager Pro
+                    description:
+                      type: Property
+                      value: A professional service for managing and publishing enterprise ontologies and data schemas.
+                    url:
+                      type: Property
+                      value: https://example.com/ontomanager
+                    hasVersion:
+                      type: Property
+                      value: 2.5.0
+                    maintainer:
+                      type: Property
+                      value:
+                        name: Semantic Solutions Inc.
+                        url: https://semanticsol.com
+                    dataspaceProductPurpose:
+                      type: Property
+                      value: To provide a centralized, governed repository for data models, ensuring semantic interoperability across the data space.
+                    documentation:
+                      type: Property
+                      value: https://docs.semanticsol.com/ontomanager
+                    license:
+                      type: Property
+                      value: https://example.com/licenses/commercial-eula
+                    licenseDeclared:
+                      type: Property
+                      value: UNLICENSED
+                    dataspaceServiceCategory:
+                      type: Property
+                      value: Federation services
+                    dataspaceService:
+                      type: Property
+                      value: Vocabulary Services
+                    dataspaceBuildingBlock:
+                      type: Property
+                      value: Semantic Interoperability
+                    technologyReadinessLevel:
+                      type: Property
+                      value: 9
+                    dataModelDomain:
+                      type: Property
+                      value:
+                      - Healthcare
+                      - Finance
+                    dataModelSpecificationType:
+                      type: Property
+                      value: Ontology
+                    supportedSyntaxes:
+                      type: Property
+                      value:
+                      - OWL
+                      - RDFS
+                      - SKOS
+                      - SHACL
+                    importFormats:
+                      type: Property
+                      value:
+                      - application/rdf+xml
+                      - text/turtle
+                      - application/vnd.ms-excel
+                    exportFormats:
+                      type: Property
+                      value:
+                      - application/json
+                      - application/rdf+xml
+                      - text/turtle
+                    dataModelVersioning:
+                      type: Property
+                      value: Full History
+                    governanceFeatures:
+                      type: Property
+                      value: Role-based access control, working groups workflows, change request management.
+                    publicationAccessibility:
+                      type: Property
+                      value:
+                      - Persistent URIs
+                      - SPARQL endpoint
+                      - Web Portal
+                    validationCapabilities:
+                      type: Property
+                      value: SHACL validator
+                    supportedStandards:
+                      type: Property
+                      value: ISO 15926
+                    mappingFunctionalities:
+                      type: Property
+                      value: Provides a graphical interface for creating and managing mappings between different ontologies.
+                    '@context': https://smart-data-models.github.io/dataModel.DataSpace/context.jsonld
+components:
+  schemas:
+    VocabularyService:
+      $ref: https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/model.yaml#/VocabularyService
