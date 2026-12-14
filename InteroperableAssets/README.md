@@ -9,7 +9,7 @@ List of the interoperable assets that a data space disclose to other data space 
 Created for the Data Spaces Support Center
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.DataSpace/InteroperableAssets/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.DataSpace/InteroperableAssets/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.DataSpace/blob/master/InteroperableAssets/doc/spec.md)
 

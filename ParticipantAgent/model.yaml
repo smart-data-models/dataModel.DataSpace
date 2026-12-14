@@ -33,10 +33,12 @@ ParticipantAgent:
         - items:
             properties:
               conformsTo:
+                anyOf:
+                  - items:
+                      type: string
+                    type: array
+                  - type: string
                 description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                items:
-                  type: string
-                type: array
                 x-ngsi:
                   type: Property
               homepage:
@@ -59,10 +61,12 @@ ParticipantAgent:
           type: array
         - properties:
             conformsTo:
+              anyOf:
+                - items:
+                    type: string
+                  type: array
+                - type: string
               description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-              items:
-                type: string
-              type: array
               x-ngsi:
                 type: Property
             homepage:
@@ -94,10 +98,11 @@ ParticipantAgent:
             - items:
                 properties:
                   conformsTo:
+                    anyOf:
+                      - items: {}
+                        type: array
+                      - type: string
                     description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                    items:
-                      type: string
-                    type: array
                     x-ngsi:
                       type: Property
                   homepage:
@@ -118,29 +123,33 @@ ParticipantAgent:
                       type: Property
                 type: object
               type: array
-            - conformsTo:
-                description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                items:
+            - properties:
+                conformsTo:
+                  anyOf:
+                    - items:
+                        type: string
+                      type: array
+                    - type: string
+                  description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
+                  x-ngsi:
+                    type: Property
+                homepage:
+                  description: Homepage of the specification. Corresponds to foaf:homepage
+                  format: uri
                   type: string
-                type: array
-                x-ngsi:
-                  type: Property
-              homepage:
-                description: Homepage of the specification. Corresponds to foaf:homepage
-                format: uri
-                type: string
-                x-ngsi:
-                  type: Property
-              name:
-                description: Name of the specification or standard. Corresponds to dc:title
-                type: string
-                x-ngsi:
-                  type: Property
-              standardizedBy:
-                description: The standardization body. Corresponds to tcat:standardizedBy
-                type: string
-                x-ngsi:
-                  type: Property
+                  x-ngsi:
+                    type: Property
+                name:
+                  description: Name of the specification or standard. Corresponds to dc:title
+                  type: string
+                  x-ngsi:
+                    type: Property
+                standardizedBy:
+                  description: The standardization body. Corresponds to tcat:standardizedBy
+                  type: string
+                  x-ngsi:
+                    type: Property
+              type: object
           description: Details of data model(s) used for Verifiable Credentials.
           minItems: 1
           x-ngsi:
@@ -150,10 +159,11 @@ ParticipantAgent:
             - items:
                 properties:
                   conformsTo:
+                    anyOf:
+                      - items: {}
+                        type: array
+                      - type: string
                     description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                    items:
-                      type: string
-                    type: array
                     x-ngsi:
                       type: Property
                   homepage:
@@ -174,29 +184,33 @@ ParticipantAgent:
                       type: Property
                 type: object
               type: array
-            - conformsTo:
-                description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                items:
+            - properties:
+                conformsTo:
+                  anyOf:
+                    - items:
+                        type: string
+                      type: array
+                    - type: string
+                  description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
+                  x-ngsi:
+                    type: Property
+                homepage:
+                  description: Homepage of the specification. Corresponds to foaf:homepage
+                  format: uri
                   type: string
-                type: array
-                x-ngsi:
-                  type: Property
-              homepage:
-                description: Homepage of the specification. Corresponds to foaf:homepage
-                format: uri
-                type: string
-                x-ngsi:
-                  type: Property
-              name:
-                description: Name of the specification or standard. Corresponds to dc:title
-                type: string
-                x-ngsi:
-                  type: Property
-              standardizedBy:
-                description: The standardization body. Corresponds to tcat:standardizedBy
-                type: string
-                x-ngsi:
-                  type: Property
+                  x-ngsi:
+                    type: Property
+                name:
+                  description: Name of the specification or standard. Corresponds to dc:title
+                  type: string
+                  x-ngsi:
+                    type: Property
+                standardizedBy:
+                  description: The standardization body. Corresponds to tcat:standardizedBy
+                  type: string
+                  x-ngsi:
+                    type: Property
+              type: object
           description: Details of the API(s) used for issuing Verifiable Credentials.
           minItems: 1
           x-ngsi:
@@ -206,10 +220,11 @@ ParticipantAgent:
             - items:
                 properties:
                   conformsTo:
+                    anyOf:
+                      - items: {}
+                        type: array
+                      - type: string
                     description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                    items:
-                      type: string
-                    type: array
                     x-ngsi:
                       type: Property
                   homepage:
@@ -230,30 +245,34 @@ ParticipantAgent:
                       type: Property
                 type: object
               type: array
-            - conformsTo:
-                description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                items:
+            - properties:
+                conformsTo:
+                  anyOf:
+                    - items:
+                        type: string
+                      type: array
+                    - type: string
+                  description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
+                  x-ngsi:
+                    type: Property
+                homepage:
+                  description: Homepage of the specification. Corresponds to foaf:homepage
+                  format: uri
                   type: string
-                type: array
-                x-ngsi:
-                  type: Property
-              homepage:
-                description: Homepage of the specification. Corresponds to foaf:homepage
-                format: uri
-                type: string
-                x-ngsi:
-                  type: Property
-              name:
-                description: Name of the specification or standard. Corresponds to dc:title
-                type: string
-                x-ngsi:
-                  type: Property
-              standardizedBy:
-                description: The standardization body. Corresponds to tcat:standardizedBy
-                type: string
-                x-ngsi:
-                  type: Property
-          description: Details of data API(s) used for issuing Verifiable Credentials.
+                  x-ngsi:
+                    type: Property
+                name:
+                  description: Name of the specification or standard. Corresponds to dc:title
+                  type: string
+                  x-ngsi:
+                    type: Property
+                standardizedBy:
+                  description: The standardization body. Corresponds to tcat:standardizedBy
+                  type: string
+                  x-ngsi:
+                    type: Property
+              type: object
+          description: Details of data API(s) used for presenting Verifiable Presentations.
           minItems: 1
           x-ngsi:
             type: Property
@@ -271,7 +290,6 @@ ParticipantAgent:
                 type: array
               - type: string
             description: List of MIME types the data plane can accept for import. Corresponds to HTTP Accept header.
-            type: array
             x-ngsi:
               type: Property
           apiSpecification:
@@ -279,10 +297,12 @@ ParticipantAgent:
               - items:
                   properties:
                     conformsTo:
+                      anyOf:
+                        - items:
+                            type: string
+                          type: array
+                        - type: string
                       description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                      items:
-                        type: string
-                      type: array
                       x-ngsi:
                         type: Property
                     homepage:
@@ -305,10 +325,12 @@ ParticipantAgent:
                 type: array
               - properties:
                   conformsTo:
+                    anyOf:
+                      - items:
+                          type: string
+                        type: array
+                      - type: string
                     description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                    items:
-                      type: string
-                    type: array
                     x-ngsi:
                       type: Property
                   homepage:
@@ -339,7 +361,6 @@ ParticipantAgent:
                 type: array
               - type: string
             description: List of MIME types the data plane can export. Corresponds to HTTP Content-Type header.
-            type: array
             x-ngsi:
               type: Property
           openAPI:
@@ -351,7 +372,6 @@ ParticipantAgent:
               - format: uri
                 type: string
             description: Link(s) to a machine-readable interface of the API. Corresponds to tcat:openAPI.
-            type: array
             x-ngsi:
               type: Property
         type: object
@@ -583,10 +603,11 @@ ParticipantAgent:
             - items:
                 properties:
                   conformsTo:
+                    anyOf:
+                      - items: {}
+                        type: array
+                      - type: string
                     description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                    items:
-                      type: string
-                    type: array
                     x-ngsi:
                       type: Property
                   homepage:
@@ -607,29 +628,33 @@ ParticipantAgent:
                       type: Property
                 type: object
               type: array
-            - conformsTo:
-                description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                items:
+            - properties:
+                conformsTo:
+                  anyOf:
+                    - items:
+                        type: string
+                      type: array
+                    - type: string
+                  description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
+                  x-ngsi:
+                    type: Property
+                homepage:
+                  description: Homepage of the specification. Corresponds to foaf:homepage
+                  format: uri
                   type: string
-                type: array
-                x-ngsi:
-                  type: Property
-              homepage:
-                description: Homepage of the specification. Corresponds to foaf:homepage
-                format: uri
-                type: string
-                x-ngsi:
-                  type: Property
-              name:
-                description: Name of the specification or standard. Corresponds to dc:title
-                type: string
-                x-ngsi:
-                  type: Property
-              standardizedBy:
-                description: The standardization body. Corresponds to tcat:standardizedBy
-                type: string
-                x-ngsi:
-                  type: Property
+                  x-ngsi:
+                    type: Property
+                name:
+                  description: Name of the specification or standard. Corresponds to dc:title
+                  type: string
+                  x-ngsi:
+                    type: Property
+                standardizedBy:
+                  description: The standardization body. Corresponds to tcat:standardizedBy
+                  type: string
+                  x-ngsi:
+                    type: Property
+              type: object
           description: Details of authorization mechanisms used behind the transfer process.
           minItems: 1
           x-ngsi:
@@ -639,10 +664,11 @@ ParticipantAgent:
             - items:
                 properties:
                   conformsTo:
+                    anyOf:
+                      - items: {}
+                        type: array
+                      - type: string
                     description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                    items:
-                      type: string
-                    type: array
                     x-ngsi:
                       type: Property
                   homepage:
@@ -663,29 +689,33 @@ ParticipantAgent:
                       type: Property
                 type: object
               type: array
-            - conformsTo:
-                description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
-                items:
+            - properties:
+                conformsTo:
+                  anyOf:
+                    - items:
+                        type: string
+                      type: array
+                    - type: string
+                  description: Version(s) of the specification it conforms to. Corresponds to dcterms:conformsTo
+                  x-ngsi:
+                    type: Property
+                homepage:
+                  description: Homepage of the specification. Corresponds to foaf:homepage
+                  format: uri
                   type: string
-                type: array
-                x-ngsi:
-                  type: Property
-              homepage:
-                description: Homepage of the specification. Corresponds to foaf:homepage
-                format: uri
-                type: string
-                x-ngsi:
-                  type: Property
-              name:
-                description: Name of the specification or standard. Corresponds to dc:title
-                type: string
-                x-ngsi:
-                  type: Property
-              standardizedBy:
-                description: The standardization body. Corresponds to tcat:standardizedBy
-                type: string
-                x-ngsi:
-                  type: Property
+                  x-ngsi:
+                    type: Property
+                name:
+                  description: Name of the specification or standard. Corresponds to dc:title
+                  type: string
+                  x-ngsi:
+                    type: Property
+                standardizedBy:
+                  description: The standardization body. Corresponds to tcat:standardizedBy
+                  type: string
+                  x-ngsi:
+                    type: Property
+              type: object
           description: Details of protocol(s) defining the transfer process.
           minItems: 1
           x-ngsi:
@@ -716,7 +746,7 @@ ParticipantAgent:
     - type
   type: object
   x-derived-from: ''
-  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2025 Contributors to Smart Data Models Program
+  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2023 Contributors to Smart Data Models Program
   x-license-url: https://github.com/smart-data-models/dataModel.DataSpace/blob/master/ParticipantAgent/LICENSE.md
   x-model-schema: https://smart-data-models.github.io/dataModel.DataSpace/ParticipantAgent/schema.json
   x-model-tags: ''
