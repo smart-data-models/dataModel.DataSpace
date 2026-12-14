@@ -7,7 +7,7 @@ Version: 0.0.1
 A data model for a Vocabulary Service tool. This service manages and hosts data models like vocabularies, ontologies, and schemas. It extends the base ToolInformation model.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.DataSpace/VocabularyService/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.DataSpace/blob/master/VocabularyService/doc/spec.md)
 

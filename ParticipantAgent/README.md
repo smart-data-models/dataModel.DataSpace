@@ -7,7 +7,7 @@ Version: 0.0.1
 A data model for a Participant Agent (Connector) tool. This tool can implement multiple services like Credential Store, Contract Negotiation, Transfer Process, and Data Plane. It extends the base ToolInformation model.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.DataSpace/ParticipantAgent/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.DataSpace/ParticipantAgent/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.DataSpace/blob/master/ParticipantAgent/doc/spec.md)
 
